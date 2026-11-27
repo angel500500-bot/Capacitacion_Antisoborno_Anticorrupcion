@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="ANTISOBORNO_ANTICORRUPCION" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="ORG_CURSO">
+    <organization identifier="ORG_CURSO">
+      <title>Política de Antisoborno y Anticorrupción</title>
+      <!-- Sin masteryscore: el curso no se califica (casos sin nota). Solo registra completed/incomplete. -->
+      <item identifier="ITEM_CURSO" identifierref="RES_CURSO" isvisible="true">
+        <title>Política de Antisoborno y Anticorrupción</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_CURSO" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <file href="assets/audio/LEEME.txt"/>
+      <file href="assets/fonts/LICENSE-fraunces.txt"/>
+      <file href="assets/fonts/LICENSE-manrope.txt"/>
+      <file href="assets/fonts/fraunces-latin-500-normal.woff2"/>
+      <file href="assets/fonts/fraunces-latin-600-normal.woff2"/>
+      <file href="assets/fonts/manrope-latin-400-normal.woff2"/>
+      <file href="assets/fonts/manrope-latin-500-normal.woff2"/>
+      <file href="assets/fonts/manrope-latin-600-normal.woff2"/>
+      <file href="assets/fonts/manrope-latin-700-normal.woff2"/>
+      <file href="assets/fonts/manrope-latin-800-normal.woff2"/>
+      <file href="content/01-inicio.js"/>
+      <file href="content/02-politica.js"/>
+      <file href="content/03-casos.js"/>
+      <file href="content/04-cierre.js"/>
+      <file href="css/base.css"/>
+      <file href="css/components.css"/>
+      <file href="css/layout.css"/>
+      <file href="css/sections.css"/>
+      <file href="js/audio.js"/>
+      <file href="js/components.js"/>
+      <file href="js/config.js"/>
+      <file href="js/icons-color.js"/>
+      <file href="js/icons.js"/>
+      <file href="js/illustrations.js"/>
+      <file href="js/interactions.js"/>
+      <file href="js/main.js"/>
+      <file href="js/navigation.js"/>
+      <file href="js/progress.js"/>
+      <file href="js/scorm.js"/>
+      <file href="js/sync-times.js"/>
+      <file href="js/sync.js"/>
+      <file href="js/toc.js"/>
+    </resource>
+  </resources>
+</manifest>
