@@ -237,7 +237,14 @@ function startTTS(pos) {
 function loopTTS() {
   if (!P.playing || P.mode !== "tts") return;
   var c = P.chunk, pos = P.syncPos;
-  if (c) { var f = Math.min(1, (performance.now() - P.chunkStart) / (P.chunkEst * 1000)); pos = Math.max(pos, c.s + f * c.t.length * 0.98); }
+  if (c) {
+    var f = Math.min(1, (performance.now() - P.chunkStart) / (P.chunkEst * 1000)), est = c.s + f * c.t.length * 0.98;
+    /* Voces en línea (p. ej. «Google español» en Chrome) no informan la palabra que pronuncian
+       (sin eventos onboundary). En ese caso la posición se estima por tiempo para que el
+       contenido aparezca a la par del audio y no recién al terminar cada frase. */
+    if (!P.ttsBoundary) P.syncPos = Math.max(P.syncPos, est);
+    pos = Math.max(pos, est);
+  }
   renderProgress(Math.min(.995, pos / Math.max(1, P.len)));
   P.raf = requestAnimationFrame(loopTTS);
 }
