@@ -147,10 +147,10 @@ SLIDES.push(
 
 /* ---------- 12 · Situaciones que pueden ocurrir en el trabajo (PPT 12) · sincronizado por área ---------- */
 { id: "12", menu: "politica", tema: "Situaciones en el trabajo", title: "Situaciones que pueden ocurrir en el trabajo",
-  narr: [{ k: "12-situaciones", t: "Los riesgos pueden aparecer en cualquier área. En compras, un proveedor puede ofrecer una ventaja para ser seleccionado. En ventas, un cliente puede solicitar una comisión personal. En almacén, alguien puede pedir registrar una entrega inexistente. Y durante un trámite, un intermediario puede pedir un pago oculto. Todos debemos reconocer estas señales y actuar de acuerdo con las reglas de la empresa." }],
+  narr: [{ k: "12-situaciones", t: "Los riesgos pueden aparecer en cualquier área. En logística, un proveedor puede ofrecer una ventaja para ser seleccionado. En ventas, un cliente puede solicitar una comisión personal. En almacén, alguien puede pedir registrar una entrega inexistente. Y durante un trámite, un intermediario puede pedir un pago oculto. Todos debemos reconocer estas señales y actuar de acuerdo con las reglas de la empresa." }],
   render: function (s) {
     return head(s) + '<div class="grid g4">' +
-      ccard("box", "Compras", "Un proveedor ofrece dinero para que lo elijan.", "en compras") +
+      ccard("box", "Logística", "Un proveedor ofrece dinero para que lo elijan.", "en logística") +
       ccard("chart", "Ventas", "Un cliente pide una comisión personal para comprar.", "en ventas") +
       ccard("truck", "Almacén", "Alguien ofrece un regalo para registrar una entrega que no ocurrió.", "en almacén") +
       ccard("gov", "Trámites", "Un intermediario pide dinero sin sustento para «agilizar» una gestión.", "durante un trámite") + "</div>";
